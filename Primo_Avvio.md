@@ -8,7 +8,7 @@ Premendo il tasto \ potrai passare da modalità finestra a tutto schermo e vicev
 
 **Non riesco a modificare la lingua in italiano, come faccio?**
 
-Per modificare al lingua dovrai andare in Addons > Instal from repository > Look adn feel > Languages > Italian > Install.
+Per modificare al lingua dovrai andare in Addons > Instal from repository > Look and feel > Languages > Italian > Install.
 
 **Ho kodi che mi da problemi dopo l'aggiornamento, come mai?**
 
