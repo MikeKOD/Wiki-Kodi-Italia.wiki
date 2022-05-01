@@ -1,0 +1,4 @@
+* **Ho appena acquistato un box e c'è l'app Kodi preinstallata, va bene? **
+In linea di massima, consigliamo di installare sempre una versione ufficiale, quelle preinstallate dalla casa madre sono sempre app modificate e questo non consente a noi di escludere che in futuro possiate avere problemi.
+* **Voglio installare l'ultima versione di kodi?**
+Al momento l'unica alternativa è di installarlo dal sito ufficiale kodi.tv/download. Purtroppo al momento gli standard di Google sono fissati al target api 30 ovvero Android 11 mentre APK di Kodi ha ancora il target api 29 di Android 10, non superando questo requisito non può essere caricato/approvato nello store.
