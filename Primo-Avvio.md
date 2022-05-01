@@ -1,0 +1,16 @@
+**Ho installato e avviato per la prima volta Kodi sul mio dispositivo, ma lo schermo è nero, come mai?**
+
+Se hai un dispositivo android devi settare il refresh del tuo schermo a 60 mHz.
+
+**Kodi mi si avvia solo in modalità finestra e non mi va più in fullscreen, come risolvo? **
+
+Premendo il tasto \ potrai passare da modalità finestra a tutto schermo e viceversa.
+
+**Non riesco a modificare la lingua in italiano, come faccio?**
+
+Per modificare al lingua dovrai andare in Addons > Instal from repository > Look adn feel > Languages > Italian > Install.
+
+**Ho kodi che mi da problemi dopo l'aggiornamento, come mai?**
+
+Se hai fatto un aggiornamento da Kodi 18.x a Kodi 19.x sarebbe il caso di fare una installazione pulita di Kodi e reinstallando tutto. Questo perché Kodi 18 è stato programmato in Phyton 2.x e la versione 19 in Phyton 3.0 per questo motivo gli addons e kodi steKsso potrebbe aver problemi.
+
