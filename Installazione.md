@@ -22,5 +22,5 @@ Per iPhone hai tre opzioni:
 
  - [Sideloadly](https://sideloadly.io/) versione da iOS 7 fino a iOS 15 (e altre versioni iOS in futuro)
 
-L'ultima è gratuita e non serve jailbreak, ma ogni settimana devi metterci le mani.
+Le ultime due sono gratuite e non serve jailbreak, ma il procedimento dovrà essere effetuato nuovamente ogni 7 giorni.
 
