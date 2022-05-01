@@ -16,7 +16,7 @@ Per iPhone hai tre opzioni:
 
  - [Jailbreak](https://www.theiphonewiki.com/wiki/Jailbreak)
 
- - eventuali metodi a pagamento
+ - eventuali metodi a pagamento come un account Apple Developer Program o l'Apple Developer Enterprise
 
  - metodo [AltStore](https://altstore.io/) versione iOS minima 12.2
 
