@@ -18,9 +18,9 @@ Per iPhone hai tre opzioni:
 
  - eventuali metodi a pagamento come un account Apple Developer Program o l'Apple Developer Enterprise
 
- - metodo [AltStore](https://altstore.io/) versione iOS minima 12.2
+ - metodo [AltStore](https://altstore.io/) versione iOS minima 12.2*
 
- - [Sideloadly](https://sideloadly.io/) versione da iOS 7 fino a iOS 15 (e altre versioni iOS in futuro)
+ - [Sideloadly](https://sideloadly.io/) versione da iOS 7 fino a iOS 15 (e altre versioni iOS in futuro)*
 
-Le ultime due sono gratuite e non serve jailbreak, ma il procedimento dovrà essere effetuato nuovamente ogni 7 giorni.
+*Le ultime due sono gratuite e non serve jailbreak, ma il procedimento dovrà essere effetuato nuovamente ogni 7 giorni.
 
