@@ -18,7 +18,7 @@ Per iPhone hai tre opzioni:
 
  - paghi
 
- - metodo alt store versione iOS minima 12.2
+ - metodo [AltStore](https://altstore.io/) versione iOS minima 12.2
 
  - [sideloadly](https://sideloadly.io/)
 
