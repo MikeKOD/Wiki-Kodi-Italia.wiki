@@ -13,6 +13,7 @@ Devi installare Downlaoder dallo store Fire, poi navigare sul sito Kodi.tv (i ca
 **Come si installa kodi su iOS?**
 
 Per iPhone hai tre opzioni:
+
     - jailbreak
 
     - paghi
