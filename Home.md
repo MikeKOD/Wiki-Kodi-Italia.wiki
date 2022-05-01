@@ -6,3 +6,6 @@ Qui di seguito troverete alcune domane frequenti che ci vengono fatte sul canale
 * [Info Generali](info_generali)
 * [Installazione](installazione)
 * [Primo Avvio](primo_avvio)
+* [Personalizzazione](Personalizzazione)
+* [Addons](Addons)
+*
