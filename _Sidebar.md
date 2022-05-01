@@ -1,0 +1,7 @@
+Home
+Addons
+Info_Generali
+Installazione
+Personalizzazione
+Primo_Avvio
+Streaming
