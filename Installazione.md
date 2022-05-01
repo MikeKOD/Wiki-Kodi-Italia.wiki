@@ -14,13 +14,13 @@ Devi installare Downlaoder dallo store Fire, poi navigare sul sito Kodi.tv (i ca
 
 Per iPhone hai tre opzioni:
 
-    # jailbreak
+ - jailbreak
 
-    # paghi
+ - paghi
 
-    # metodo alt store verione iOS minima 12.2
+ - metodo alt store versione iOS minima 12.2
 
-    # [sideloadly](https://sideloadly.io/)
+ - [sideloadly](https://sideloadly.io/)
 
 L'ultima è gratuita e non serve jailbreak, ma ogni settimana devi metterci le mani.
 
