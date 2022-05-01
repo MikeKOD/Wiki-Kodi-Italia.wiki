@@ -1,14 +1,14 @@
 Durante lo streaming possono capitare dei piccoli problemi, per lo più risolvibili facilmente.
 
-**Mi consigliate una buona VPN? **
+**Mi consigliate una buona VPN?**
 
 Le VPN servono solo per vedere contenuti bloccati nel tuo paese o che necessitano di geolocalizzazione in uno stato diverso da quello in cui sei. Se la volete installare per sicurezza di non essere tracciato, penso proprio che hai sbagliato strada, no serve a nasconderti come fanno vedere nei film.
 
-**Mi compare impossibile riprodurre controllare log, come si fa? **
+**Mi compare impossibile riprodurre controllare log, come si fa?**
 
 Dal repo di kodi installa _Kodi Log Upload_ e scrivici qui il link che ti restituisce.
 
-**Kodi non mi riproduce più l'audio, come risolvo? **
+**Kodi non mi riproduce più l'audio, come risolvo?**
 
  - In questo caso ci sono più soluzioni diverse in base al tipo dispositivo.
 
@@ -30,6 +30,6 @@ Il problema dipende da 2 tipi di connessione, la tua connessione e quella del se
 
 Dovete capire che chi carica questi filmati ha da tenere in conto 2 fattori, lo spazio sul proprio server (più la qualità è alta meno film ci stanno) e la connessione con cui trasmette lo streaming. Un film di qualità ha pesi che raggiungono i 30/40 GB cosa che difficilmente troverete su un server di streaming perchè opteranno a tenere un bit-rate più basso per ridurre notevolmente il peso del file stesso. Per avere una ottima qualità dovrete passare allo streaming tramite Elementum e i torrent.
 
-**Il mio kodi è lento, cancellando la caches si velocizzerà? **
+**Il mio kodi è lento, cancellando la caches si velocizzerà?**
 
 Kodi scarica tutte le informazioni dei film che aggiungi alla libreria e li salva nei dati, quindi cancellare la caches non risolve di molto la vita. La caches viene usata molto anche dagli addons, quindi rischi di rallentare il funzionamento di questi, ma non pensare di cancellare i dati dalle impostazioni memoria dell'app (android) perchè cosi facendo resetterai il tuo kodi alle impostazioni di fabbrica. Piuttosto ti consigliamo di usare l'addon di manutenzione di The Groove (!addons sul gruppo telegram).
