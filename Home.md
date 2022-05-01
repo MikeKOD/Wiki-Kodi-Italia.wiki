@@ -8,4 +8,4 @@ Qui di seguito troverete alcune domane frequenti che ci vengono fatte sul canale
 * [Primo Avvio](primo_avvio)
 * [Personalizzazione](Personalizzazione)
 * [Addons](Addons)
-*
+* [Streaming](Streaming)
