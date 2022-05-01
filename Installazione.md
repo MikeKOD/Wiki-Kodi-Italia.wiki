@@ -20,7 +20,7 @@ Per iPhone hai tre opzioni:
 
  - metodo [AltStore](https://altstore.io/) versione iOS minima 12.2
 
- - [Sideloadly](https://sideloadly.io/)
+ - [Sideloadly](https://sideloadly.io/) Sideloadly dovrebbe supportare iOS 7 fino a iOS 15 (e altre versioni iOS in futuro
 
 L'ultima è gratuita e non serve jailbreak, ma ogni settimana devi metterci le mani.
 
