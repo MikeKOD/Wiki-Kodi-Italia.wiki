@@ -5,3 +5,4 @@ Qui di seguito troverete alcune domane frequenti che ci vengono fatte sul canale
 
 * [Info Generali](infogenerali)
 * [Installazione](installazione)
+* [Primo Avvio](Primo Avvio)
