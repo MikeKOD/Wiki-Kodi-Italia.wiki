@@ -1,1 +1,1 @@
-Wiki realizzata per [@Kodiitalia](t.me/kodiitalia)
+Wiki realizzata per [@Kodiitalia](https://t.me/kodiitalia)
