@@ -1,4 +1,4 @@
-Kodi Entertainment Center o più semplicemente Kodi, precedentemente chiamato Xbox Media Center (XBMC) è un programma open source per la gestione di un completo media center o Home theater PC nato per la console Xbox ed oggi disponibile per Android, IOS macOS, Windows, Linux, Apple TV, Raspberry Pi, Odroid C-2 e box con SoC AMLogic.
+Kodi Entertainment Center o più semplicemente Kodi, precedentemente chiamato Xbox Media Center (XBMC) è un programma open source per la gestione di un completo media center o Home theater PC nato per la console Xbox ed oggi disponibile per Android, IOS, macOS, Windows, Linux, Apple TV, Raspberry Pi, Odroid C-2 e box con SoC AMLogic.
 
 È il successore dell'Xbox Media Player (XBMP) con un'interfaccia grafica ed un core rinnovati dagli stessi sviluppatori dell'XBMP. Kodi è stato pubblicamente annunciato nell'ottobre 2003. È disponibile anche come sistema operativo multimediale autonomo, basato su Linux, chiamato LibreELEC.
 
