@@ -2,7 +2,7 @@
 
 Consigliamo di rimuovere eventuali versioni preinstallate e di installare sempre la versione ufficiale di Kodi reperibile dai siti ufficiali https://kodi.tv/download/ o http://mirrors.kodi.tv/releases/, le versioni preinstallate oltre a essere outdatate e obsolete sono quasi sempre sempre versioni modificate o fork e questo non consente a noi di escludere eventuali modifiche malevoli o che in futuro possiate riscontrare problemi.
 
-**Voglio installare l'ultima versione di kodi da Google Play Store ma non riesco e mi trovo sempre la versione 19.3 di Kodi perché ?**
+**Voglio installare l'ultima versione di kodi o aggiornarla ma da Google Play Store non riesco e mi trovo sempre la versione 19.3 di Kodi perché ?**
 
 Al momento l'unico modo per poter Installare/aggiornare Kodi alla versione 19.4 è di scaricarlo dai siti ufficiali menzionati precedentemente, purtroppo recentemente gli standard di Google sono stati aggiornati e impongo che i nuovi APK abbiano come target il livello API 30 ovvero Android 11 mentre APK di Kodi ha ancora il livello API 29 di Android 10, non superando questo requisito non può essere caricato/approvato nello store.
 
