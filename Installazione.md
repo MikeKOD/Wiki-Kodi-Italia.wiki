@@ -1,6 +1,6 @@
-**Ho appena acquistato un box e c'è l'app Kodi preinstallata, va bene**?
+**Ho appena acquistato un box Android e c'è l'app Kodi preinstallata o una versione molto simile con un nome diverso va bene**?
 
-In linea di massima, consigliamo di installare sempre una versione ufficiale, quelle preinstallate dalla casa madre sono sempre app modificate e questo non consente a noi di escludere che in futuro possiate avere problemi.
+Consigliamo di rimuovere eventuali versioni preinstallate e di installare sempre la versione ufficiale di Kodi reperibile dal sito ufficiale https://kodi.tv/download/ o http://mirrors.kodi.tv/releases/, le versioni preinstallate oltre a essere outdatate e obsolete sono quasi sempre sempre versioni modificate o fork e questo non consente a noi di escludere che in futuro possiate avere problemi.
 
 **Voglio installare l'ultima versione di kodi?**
 
