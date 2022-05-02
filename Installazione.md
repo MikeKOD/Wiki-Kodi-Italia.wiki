@@ -12,7 +12,7 @@ Devi installare Downlaoder dallo store Fire, poi navigare sul sito Kodi.tv (i ca
 
 **Come si installa kodi su iOS?**
 
-Per iPhone hai le seguenti opzioni:
+Per i dispositivi Apple hai le seguenti opzioni:
 
  - Jailbreak, puoi verificare se sul tuo dispositivo è possibile eseguire il Jailbreak [qui](https://www.theiphonewiki.com/wiki/Jailbreak) 
 
