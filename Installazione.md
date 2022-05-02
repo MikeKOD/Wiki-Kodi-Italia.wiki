@@ -18,9 +18,9 @@ Per i dispositivi Apple hai le seguenti opzioni:
 
  - [Eventuali metodi a pagamento come un account Apple Developer Program o l'Apple Developer Enterprise](https://developer.apple.com/it/support/enrollment/#:~:text=Completare%20la%20procedura%20d'iscrizione&text=La%20quota%20annuale%20per%20l,durante%20la%20procedura%20d'iscrizione.)
 
- - Metodo [AltStore](https://altstore.io/) versione iOS minima 12.2
+ - [AltStore](https://altstore.io/) (versione iOS minima 12.2)
 
- - [Sideloadly](https://sideloadly.io/) versione da iOS 7 fino a iOS 15 (e altre versioni iOS in futuro)
+ - [Sideloadly](https://sideloadly.io/) (versione da iOS 7 fino a iOS 15 (e altre versioni iOS in futuro))
 
 Le ultime due sono gratuite e non serve jailbreak, ma richiedono un ID Apple e il procedimento dovrà essere effettuato nuovamente ogni 7 giorni.
 
