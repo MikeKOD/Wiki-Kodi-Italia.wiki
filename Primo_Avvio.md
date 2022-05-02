@@ -2,7 +2,7 @@
 
 Se hai un dispositivo android devi settare il refresh del tuo schermo a 60 mHz.
 
-**Kodi mi si avvia solo in modalità finestra e non mi va più in fullscreen, come risolvo? **
+**Kodi mi si avvia solo in modalità finestra e non mi va più in fullscreen, come risolvo?**
 
 Premendo il tasto \ potrai passare da modalità finestra a tutto schermo e viceversa.
 
