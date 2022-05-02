@@ -28,7 +28,7 @@ Il problema dipende da 2 tipi di connessione, la tua connessione e quella del se
 
 **Come mai i filmati che trovo a 1080p non sembrano rispecchiare quella risoluzione o comunque non hanno una qualità decente?**
 
-Dovete capire che chi carica questi filmati ha da tenere in considerazione 2 fattori, lo spazio disponibile sul proprio server o che ha affittato (più la qualità è alta meno film ci stanno) e la connessione con cui trasmette lo streaming. Un film con una buona qualità può avere un peso che raggiunge i 30/40 GB cosa che difficilmente troverete su un server di streaming perchè opteranno a tenere un bit-rate più basso per ridurre notevolmente il peso del file stesso. Per avere una ottima qualità dovrete passare allo streaming tramite Elementum e i torrent.
+Dovete capire che chi carica questi filmati ha da tenere in considerazione 2 fattori, lo spazio disponibile sul proprio server o sul server che ha affittato (più la qualità è alta meno film ci stanno) e la connessione con cui trasmette lo streaming. Un film con una buona qualità può avere un peso che raggiunge i 30/40 GB cosa che difficilmente troverete su un server di streaming perchè opteranno a tenere un bit-rate più basso per ridurre notevolmente il peso del file stesso. Per avere una ottima qualità dovrete passare allo streaming tramite Elementum e i torrent.
 
 **Il mio kodi è lento, cancellando la cache si velocizzerà?**
 
