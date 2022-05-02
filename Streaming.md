@@ -30,6 +30,6 @@ Il problema dipende da 2 tipi di connessione, la tua connessione e quella del se
 
 Dovete capire che chi carica questi filmati ha da tenere in conto 2 fattori, lo spazio sul proprio server (più la qualità è alta meno film ci stanno) e la connessione con cui trasmette lo streaming. Un film con una buona qualità può avere un peso che raggiunge i 30/40 GB cosa che difficilmente troverete su un server di streaming perchè opteranno a tenere un bit-rate più basso per ridurre notevolmente il peso del file stesso. Per avere una ottima qualità dovrete passare allo streaming tramite Elementum e i torrent.
 
-**Il mio kodi è lento, cancellando la caches si velocizzerà?**
+**Il mio kodi è lento, cancellando la cache si velocizzerà?**
 
 Kodi scarica tutte le informazioni dei film che aggiungi alla libreria e li salva nei dati, quindi cancellare la cache non risolve di molto la vita. La cache viene usata molto anche dagli addons, quindi rischi di rallentare il funzionamento di questi, ma non pensare di cancellare i dati dalle impostazioni memoria dell'app (android) perchè cosi facendo resetterai il tuo kodi alle impostazioni di fabbrica. Piuttosto ti consigliamo di usare l'addon di manutenzione di The Groove (!addons sul gruppo telegram).
