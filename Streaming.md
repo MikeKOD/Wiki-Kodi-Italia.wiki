@@ -32,4 +32,4 @@ Dovete capire che chi carica questi filmati ha da tenere in conto 2 fattori, lo 
 
 **Il mio kodi è lento, cancellando la caches si velocizzerà?**
 
-Kodi scarica tutte le informazioni dei film che aggiungi alla libreria e li salva nei dati, quindi cancellare la caches non risolve di molto la vita. La cache viene usata molto anche dagli addons, quindi rischi di rallentare il funzionamento di questi, ma non pensare di cancellare i dati dalle impostazioni memoria dell'app (android) perchè cosi facendo resetterai il tuo kodi alle impostazioni di fabbrica. Piuttosto ti consigliamo di usare l'addon di manutenzione di The Groove (!addons sul gruppo telegram).
+Kodi scarica tutte le informazioni dei film che aggiungi alla libreria e li salva nei dati, quindi cancellare la cache non risolve di molto la vita. La cache viene usata molto anche dagli addons, quindi rischi di rallentare il funzionamento di questi, ma non pensare di cancellare i dati dalle impostazioni memoria dell'app (android) perchè cosi facendo resetterai il tuo kodi alle impostazioni di fabbrica. Piuttosto ti consigliamo di usare l'addon di manutenzione di The Groove (!addons sul gruppo telegram).
