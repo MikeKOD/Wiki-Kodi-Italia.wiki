@@ -26,7 +26,7 @@ Il buffer non è altro che un pre-caricamento di parte del video che visualizzi 
 
 Il problema dipende da 2 tipi di connessione, la tua connessione e quella del server che trasmette il file. Mentre nel primo caso si può tentare di risolvere il problema, nel secondo caso, che è la variane che capita più spesso, il server di Streaming non ha abbastanza connessione per gestire il tuo singolo flusso o più flussi assieme.
 
-**Come mai i filmati che trovo a 1080p non sembrano rispecchiare quella risoluzione o comunque non sono presenti film con qualità decente?**
+**Come mai i filmati che trovo a 1080p non sembrano rispecchiare quella risoluzione o comunque non hanno una qualità decente?**
 
 Dovete capire che chi carica questi filmati ha da tenere in conto 2 fattori, lo spazio sul proprio server (più la qualità è alta meno film ci stanno) e la connessione con cui trasmette lo streaming. Un film con una buona qualità può avere un peso che raggiunge i 30/40 GB cosa che difficilmente troverete su un server di streaming perchè opteranno a tenere un bit-rate più basso per ridurre notevolmente il peso del file stesso. Per avere una ottima qualità dovrete passare allo streaming tramite Elementum e i torrent.
 
