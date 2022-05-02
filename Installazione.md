@@ -4,7 +4,7 @@ Consigliamo di rimuovere eventuali versioni preinstallate e di installare sempre
 
 **Voglio installare l'ultima versione di kodi da Google Play Store ma non riesco e mi trovo sempre la versione 19.3 di Kodi perché ?**
 
-Al momento l'unico modo per poter Installare/aggiornare Kodi alla versione 19.4 è di scaricarlo dai siti ufficiali menzionati precedentemente, purtroppo al momento gli standard di Google sono stati aggiornati e impongo che i nuovi APK abbiano come target il livello API 30 ovvero Android 11 mentre APK di Kodi ha ancora il livello API 29 di Android 10, non superando questo requisito non può essere caricato/approvato nello store.
+Al momento l'unico modo per poter Installare/aggiornare Kodi alla versione 19.4 è di scaricarlo dai siti ufficiali menzionati precedentemente, purtroppo recentemente gli standard di Google sono stati aggiornati e impongo che i nuovi APK abbiano come target il livello API 30 ovvero Android 11 mentre APK di Kodi ha ancora il livello API 29 di Android 10, non superando questo requisito non può essere caricato/approvato nello store.
 
 **Come si installa kodi sulla Fire Stick?**
 
