@@ -10,7 +10,7 @@ Al momento l'unica alternativa è di installarlo dal sito ufficiale kodi.tv/down
 
 Devi installare Downlaoder dallo store Fire, poi navigare sul sito Kodi.tv (i caratteri : e / vanno resi visibili cliccando sul tasto #$%), selezionare la tua piattaforma Android, arm64-v8a per le versione 4K e armeabi-v7a per tutte le altre clicca Download e alla fine su installa.
 
-**Come si installa kodi su iOS?**
+**Come si installa kodi su iOS o tvOS?**
 
 Per i dispositivi Apple hai le seguenti opzioni:
 
