@@ -6,9 +6,9 @@ Se il dispositivo Android in questione ha un display che supporta il refresh rat
 
 Premendo il tasto \ potrai passare da modalità finestra a tutto schermo e viceversa.
 
-**Non riesco a modificare la lingua di Kodi con quella da me desiderata, come posso fare?**
+**Come posso modificare la lingua di Kodi con quella da me desiderata?**
 
-Per modificare la lingua dovrai recarti nella sezione Addons > Instal from repository > Kodi Addon repository > Look and feel > Languages > Lingua desiderata > Install.
+Per modificare la lingua recati in Settings > Interface > Regional > Language > Lindua desiderata, nel caso l'unica lingua selezionabile sia solo English è possibile modificarla recandoti nella sezione Addons > Instal from repository > Kodi Addon repository > Look and feel > Languages > Lingua desiderata > Install.
 
 **Ho kodi che mi da problemi dopo l'aggiornamento, come mai?**
 
