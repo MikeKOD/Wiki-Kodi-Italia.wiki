@@ -6,7 +6,7 @@ Se il dispositivo Android in questione ha un display che supporta il refresh rat
 
 Premendo il tasto \ potrai passare da modalità finestra a tutto schermo e viceversa.
 
-**Non riesco a modificare la lingua di Kodi con quella a me interessata, come posso fare?**
+**Non riesco a modificare la lingua di Kodi con quella da me desiderata, come posso fare?**
 
 Per modificare la lingua dovrai recarti nella sezione Addons > Instal from repository > Look and feel > Languages > Lingua desiderata > Install.
 
