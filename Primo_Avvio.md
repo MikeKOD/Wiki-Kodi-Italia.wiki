@@ -1,6 +1,6 @@
 **Dopo aver installato Kodi e averlo provato ad avviare per la prima volta sul mio dispositivo lo schermo è nero, come mai?**
 
-Se il dispositivo Android in questione ha un display che supporta il refresh rate dello schermo superiore a 60Hz devi recarti nelle impostazioni dello stesso e limitarlo a 60 mHz.
+Se il dispositivo Android in questione ha un display che supporta il refresh rate dello schermo superiore a 60Hz devi recarti nelle impostazioni dello stesso e limitarlo a 60Hz.
 
 **Kodi mi si avvia solo in modalità finestra e non mi va più in fullscreen, come risolvo?**
 
