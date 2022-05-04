@@ -12,5 +12,5 @@ Per modificare la lingua recati in Settings (Ingranaggio in alto a sinistra) > I
 
 **Riscontro problemi con il funzionamento degli addons dopo l'aggiornamento da Kodi 18.x a Kodi 19.x , come mai?**
 
-Se hai effettuato o è stato effettuato automaticamente l'aggiornamento da Kodi 18.x a Kodi 19.x ti consigliamo di effettuare una installazione pulita disinstallando Kodi e installando direttamente l'ultima versione disponibile (al momento la 19.4) e relativi addons desiderati, questo perché il linguaggio di programmazione di Kodi e relativi addons è stato cambiato passando da Python 2 (Kodi 18.x) a Python 3 (Kodi 19.x).
+Se hai effettuato o è stato effettuato automaticamente l'aggiornamento da Kodi 18.x a Kodi 19.x ti consigliamo di effettuare un’installazione pulita disinstallando Kodi e installando direttamente l'ultima versione disponibile (al momento la 19.4) e relativi addons desiderati, questo perché il linguaggio di programmazione di Kodi e relativi addons è stato cambiato passando da Python 2 (Kodi 18.x) a Python 3 (Kodi 19.x).
 
