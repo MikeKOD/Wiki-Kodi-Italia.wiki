@@ -1,4 +1,4 @@
-**Dopo aver installato Kodi sul mio smartphone Android e aver provato ad avviare per la prima volta, l'applicazione si avvia ma lo schermo rimane nero, come mai?**
+**Dopo aver installato Kodi sul mio smartphone Android e aver provato ad avviare per la prima volta l'applicazione si avvia ma lo schermo rimane nero, come mai?**
 
 Se lo smartphone Android in questione ha un display che supporta il refresh rate dello schermo superiore a 60Hz devi recarti nelle impostazioni dello stesso e limitarlo a 60Hz.
 
