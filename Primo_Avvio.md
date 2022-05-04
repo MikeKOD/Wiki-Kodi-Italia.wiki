@@ -10,7 +10,7 @@ Premendo il tasto \ potrai passare da modalità finestra a tutto schermo e vicev
 
 Per modificare la lingua recati in Settings > Interface > Regional > Language > Lingua desiderata, nel caso non siano disponibili ulteriori lingue selezionabile ma solo English è possibile modificarla anche recandoti nella sezione Addons > Instal from repository > Kodi Addon repository > Look and feel > Languages > Lingua desiderata > Install.
 
-**Ho kodi che mi da problemi dopo l'aggiornamento, come mai?**
+**Riscontro problemi con il funzionamento degli addons dopo l'aggiornamento da Kodi 18.x a Kodi 19.x , come mai?**
 
-Se hai fatto un aggiornamento da Kodi 18.x a Kodi 19.x sarebbe il caso di fare una installazione pulita di Kodi e reinstallando tutto. Questo perché Kodi 18 è stato programmato in Phyton 2.x e la versione 19 in Phyton 3.0 per questo motivo gli addons e kodi steKsso potrebbe aver problemi.
+Se hai effettuato l'aggiornamento da Kodi 18.x a Kodi 19.x ti consigliamo di effettuare una installazione pulita disinstallando Kodi e installando direttamente l'ultima versione disponibile (al momento la 19.4) e relativi addons desiderati, questo perché il linguaggio di programmazione di Kodi e relativi addons è stato cambiato da Python 2 (Kodi 18.x) a Python 3 (Kodi 19.x)
 
