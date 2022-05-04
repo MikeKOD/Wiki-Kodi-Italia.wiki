@@ -8,7 +8,7 @@ Premendo il tasto \ potrai passare da modalità finestra a tutto schermo e vicev
 
 **Come posso modificare la lingua di Kodi con quella da me desiderata?**
 
-Per modificare la lingua recati in Settings > Interface > Regional > Language > Lingua desiderata, nel caso bob siano disponibili ulteriori lingue selezionabile ma solo English è possibile modificarla anche recandoti nella sezione Addons > Instal from repository > Kodi Addon repository > Look and feel > Languages > Lingua desiderata > Install.
+Per modificare la lingua recati in Settings > Interface > Regional > Language > Lingua desiderata, nel caso non siano disponibili ulteriori lingue selezionabile ma solo English è possibile modificarla anche recandoti nella sezione Addons > Instal from repository > Kodi Addon repository > Look and feel > Languages > Lingua desiderata > Install.
 
 **Ho kodi che mi da problemi dopo l'aggiornamento, come mai?**
 
