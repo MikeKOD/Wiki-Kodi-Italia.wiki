@@ -1,4 +1,4 @@
-Kodi è altamente personalizzabile, poi vedere il meteo in tempo reale, modificare l'aspetto dell'interfaccia con skins fantastiche e altamente personalizzabili.
+Kodi è altamente personalizzabile, è possibile visualizzare il meteo in tempo reale, modificare l'aspetto dell'interfaccia con skins fantastiche e altamente personalizzabili.
 
 **Vorrei modificare la mia skin con una più bella come faccio?**
 
