@@ -16,7 +16,7 @@ Per i dispositivi Apple hai le seguenti opzioni:
 
  - Jailbreak, puoi verificare se sul tuo dispositivo è possibile eseguire il Jailbreak [qui](https://www.theiphonewiki.com/wiki/Jailbreak) 
 
- - [Eventuali metodi a pagamento come un account Apple Developer Program o l'Apple Developer Enterprise](https://developer.apple.com/it/support/enrollment/#:~:text=Completare%20la%20procedura%20d'iscrizione&text=La%20quota%20annuale%20per%20l,durante%20la%20procedura%20d'iscrizione.)
+ - [Eventuali metodi a pagamento come l'iscrizione all'Apple Developer Program o all'Apple Developer Enterprise](https://developer.apple.com/it/support/enrollment/#:~:text=Completare%20la%20procedura%20d'iscrizione&text=La%20quota%20annuale%20per%20l,durante%20la%20procedura%20d'iscrizione.)
 
  - [AltStore](https://altstore.io/) (versione iOS minima 12.2)
 
