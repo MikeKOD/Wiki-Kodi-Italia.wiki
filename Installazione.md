@@ -1,6 +1,6 @@
 **Ho appena acquistato un box Android dove è presente l'app di Kodi preinstallata o una versione molto simile con un nome diverso va bene**?
 
-Consigliamo di rimuovere eventuali versioni preinstallate e di installare sempre la versione ufficiale di Kodi reperibile dai siti ufficiali https://kodi.tv/download/ o http://mirrors.kodi.tv/releases/, le versioni preinstallate oltre a essere outdatate e obsolete sono quasi sempre sempre versioni modificate o fork e questo non consente a noi di escludere eventuali modifiche malevoli o che in futuro possiate riscontrare problemi.
+Consigliamo di rimuovere eventuali versioni preinstallate nel caso siano presenti e di installare sempre la versione ufficiale di Kodi reperibile dai siti ufficiali https://kodi.tv/download/ o http://mirrors.kodi.tv/releases/, le versioni preinstallate oltre a essere outdatate e obsolete sono quasi sempre sempre versioni modificate o fork e questo non consente a noi di escludere eventuali modifiche malevoli o che in futuro possiate riscontrare problemi.
 
 **Voglio installare l'ultima versione di kodi o aggiornarla ma da Google Play Store non riesco e mi ritrovo sempre la versione 19.3 di Kodi perché?**
 
